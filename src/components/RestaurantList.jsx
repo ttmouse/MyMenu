@@ -26,8 +26,8 @@ const RestaurantList = ({ restaurants, lang, onSelect, onImport }) => {
             }
 
             setImportJson(text);
-            // Show success feedback
-            alert(lang === 'zh' ? '已粘贴！请检查内容后点击确认导入' : 'Pasted! Please check and confirm');
+            // Show success message inline instead of alert
+            setImportError(''); // Clear any previous errors
         } catch (e) {
             console.error('Clipboard error:', e);
             setImportError(lang === 'zh'
@@ -197,18 +197,9 @@ const RestaurantList = ({ restaurants, lang, onSelect, onImport }) => {
                             </p>
                         </div>
 
-                        <div className="flex justify-between items-center mb-3">
-                            <p className="text-sm text-gray-600">
-                                {lang === 'zh' ? '粘贴从 AI 生成的 JSON 数据：' : lang === 'vi' ? 'Dán JSON từ AI:' : 'Paste JSON from AI:'}
-                            </p>
-                            <button
-                                onClick={handlePasteFromClipboard}
-                                className="px-3 py-1 bg-blue-500 text-white text-xs rounded hover:bg-blue-600 transition-colors flex items-center gap-1"
-                            >
-                                <i className="fas fa-clipboard"></i>
-                                {lang === 'zh' ? '从剪贴板粘贴' : lang === 'vi' ? 'Dán từ clipboard' : 'Paste from Clipboard'}
-                            </button>
-                        </div>
+                        <p className="text-sm text-gray-600 mb-3">
+                            {lang === 'zh' ? '粘贴从 AI 生成的 JSON 数据：' : lang === 'vi' ? 'Dán JSON từ AI:' : 'Paste JSON from AI:'}
+                        </p>
 
                         <textarea
                             value={importJson}
@@ -225,16 +216,17 @@ const RestaurantList = ({ restaurants, lang, onSelect, onImport }) => {
 
                         <div className="mt-4 flex gap-2">
                             <button
+                                onClick={handlePasteFromClipboard}
+                                className="flex-1 bg-blue-500 text-white py-2.5 rounded-lg hover:bg-blue-600 transition-colors font-medium flex items-center justify-center gap-1"
+                            >
+                                <i className="fas fa-clipboard"></i>
+                                {lang === 'zh' ? '从剪贴板粘贴' : lang === 'vi' ? 'Dán từ clipboard' : 'Paste from Clipboard'}
+                            </button>
+                            <button
                                 onClick={handleImport}
                                 className="flex-1 bg-emerald-500 text-white py-2.5 rounded-lg hover:bg-emerald-600 transition-colors font-medium"
                             >
                                 {lang === 'zh' ? '确认导入' : lang === 'vi' ? 'Xác nhận' : 'Confirm'}
-                            </button>
-                            <button
-                                onClick={() => setShowImportModal(false)}
-                                className="px-4 bg-gray-100 text-gray-600 py-2.5 rounded-lg hover:bg-gray-200 transition-colors"
-                            >
-                                {lang === 'zh' ? '取消' : lang === 'vi' ? 'Hủy' : 'Cancel'}
                             </button>
                         </div>
                     </div>
