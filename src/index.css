@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  /* Retaining custom colors as CSS variables for potential JS usage or extensions */
+  --color-primary: #10b981;
+  --color-bg-body: #f3f4f6;
+  --color-bg-card: #ffffff;
+  /* Assuming a default white for card background */
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  /* Tailwind's shadow-xl */
+}
+
+.container {
+  max-width: 480px;
+  /* Mobile-first focus */
+  margin: 0 auto;
+  height: 100vh;
+  height: 100dvh;
+  /* Dynamic viewport height for mobile */
+  background-color: var(--color-bg-card);
+  box-shadow: var(--shadow-xl);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--color-bg-body);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Custom Utilities */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+}

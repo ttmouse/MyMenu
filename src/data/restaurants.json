@@ -1,0 +1,568 @@
+[
+    {
+        "id": 1,
+        "name": "GU Tea Shop",
+        "description": "越南风味茶饮 Vietnamese Tea & Coffee",
+        "image": "https://placehold.co/400x300/10b981/ffffff?text=GU+Tea",
+        "rating": 4.8,
+        "status": "open",
+        "menu": [
+            {
+                "nameCN": "水果茶",
+                "nameVN": "TRÀ TRÁI CÂY",
+                "nameEN": "Fruit Tea",
+                "items": [
+                    {
+                        "id": 101,
+                        "nameCN": "招牌什锦水果茶",
+                        "nameVN": "TRÀ TRÁI CÂY THÁP CẨM",
+                        "nameEN": "Signature Mixed Fruit Tea",
+                        "price": 40
+                    },
+                    {
+                        "id": 102,
+                        "nameCN": "刺果番荔枝茶",
+                        "nameVN": "TRÀ MĂNG CẦU",
+                        "nameEN": "Soursop Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 103,
+                        "nameCN": "草莓茶",
+                        "nameVN": "TRÀ DÂU TÂY",
+                        "nameEN": "Strawberry Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 104,
+                        "nameCN": "桑葚茶",
+                        "nameVN": "TRÀ DÂU TẰM",
+                        "nameEN": "Mulberry Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 105,
+                        "nameCN": "哈密瓜茶",
+                        "nameVN": "TRÀ DỨA LƯỠI",
+                        "nameEN": "Cantaloupe Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 106,
+                        "nameCN": "菠萝棕榈籽茶",
+                        "nameVN": "TRÀ ĐẠC THƠM",
+                        "nameEN": "Pineapple Palm Seed Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 107,
+                        "nameCN": "芒果百香果茶",
+                        "nameVN": "TRÀ XOÀI CHANH DÂY",
+                        "nameEN": "Mango Passion Fruit Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 108,
+                        "nameCN": "红宝石葡萄茶",
+                        "nameVN": "TRÀ NHO RUBY",
+                        "nameEN": "Ruby Grape Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 109,
+                        "nameCN": "红心芭乐茶",
+                        "nameVN": "TRÀ ỔI HỒNG",
+                        "nameEN": "Red Guava Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 110,
+                        "nameCN": "龙眼茶",
+                        "nameVN": "TRÀ NHÃN",
+                        "nameEN": "Longan Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 111,
+                        "nameCN": "荔枝茶",
+                        "nameVN": "TRÀ VẢI",
+                        "nameEN": "Lychee Tea",
+                        "price": 35
+                    },
+                    {
+                        "id": 112,
+                        "nameCN": "桃子茶",
+                        "nameVN": "TRÀ ĐÀO",
+                        "nameEN": "Peach Tea",
+                        "price": 35
+                    }
+                ]
+            },
+            {
+                "nameCN": "奶茶",
+                "nameVN": "TRÀ SỮA",
+                "nameEN": "Milk Tea",
+                "items": [
+                    {
+                        "id": 201,
+                        "nameCN": "GU招牌特色奶茶",
+                        "nameVN": "TRÀ SỮA GUAI ĐẶC BIỆT",
+                        "nameEN": "GU Signature Milk Tea",
+                        "price": 40
+                    },
+                    {
+                        "id": 202,
+                        "nameCN": "抹茶奶茶",
+                        "nameVN": "TRÀ SỮA MATCHA",
+                        "nameEN": "Matcha Milk Tea",
+                        "price": 40
+                    },
+                    {
+                        "id": 203,
+                        "nameCN": "传统奶茶",
+                        "nameVN": "TRÀ SỮA TRUYỀN THỐNG",
+                        "nameEN": "Traditional Milk Tea",
+                        "price": 30
+                    },
+                    {
+                        "id": 204,
+                        "nameCN": "芋头奶茶",
+                        "nameVN": "TRÀ SỮA KHOAI MÔN",
+                        "nameEN": "Taro Milk Tea",
+                        "price": 30
+                    },
+                    {
+                        "id": 205,
+                        "nameCN": "薄荷奶茶",
+                        "nameVN": "TRÀ SỮA BẠC HÀ",
+                        "nameEN": "Mint Milk Tea",
+                        "price": 30
+                    },
+                    {
+                        "id": 206,
+                        "nameCN": "泰式绿奶茶",
+                        "nameVN": "TRÀ SỮA THÁI XANH",
+                        "nameEN": "Thai Green Milk Tea",
+                        "price": 30
+                    },
+                    {
+                        "id": 207,
+                        "nameCN": "乌龙奶茶",
+                        "nameVN": "TRÀ SỮA OOLONG NHAI",
+                        "nameEN": "Oolong Milk Tea",
+                        "price": 30
+                    },
+                    {
+                        "id": 208,
+                        "nameCN": "烤米奶茶",
+                        "nameVN": "TRÀ SỮA GẠO RANG",
+                        "nameEN": "Roasted Rice Milk Tea",
+                        "price": 30
+                    }
+                ]
+            },
+            {
+                "nameCN": "酸奶",
+                "nameVN": "YAOURT",
+                "nameEN": "Yogurt",
+                "items": [
+                    {
+                        "id": 301,
+                        "nameCN": "冰酸奶",
+                        "nameVN": "YAOURT ĐÁ",
+                        "nameEN": "Iced Yogurt",
+                        "price": 30
+                    },
+                    {
+                        "id": 302,
+                        "nameCN": "蓝莓酸奶",
+                        "nameVN": "YAOURT VIỆT QUẤT",
+                        "nameEN": "Blueberry Yogurt",
+                        "price": 40
+                    },
+                    {
+                        "id": 303,
+                        "nameCN": "芒果酸奶",
+                        "nameVN": "YAOURT XOÀI",
+                        "nameEN": "Mango Yogurt",
+                        "price": 40
+                    },
+                    {
+                        "id": 304,
+                        "nameCN": "草莓酸奶",
+                        "nameVN": "YAOURT DÂU",
+                        "nameEN": "Strawberry Yogurt",
+                        "price": 40
+                    },
+                    {
+                        "id": 305,
+                        "nameCN": "桃子酸奶",
+                        "nameVN": "YAOURT ĐÀO",
+                        "nameEN": "Peach Yogurt",
+                        "price": 40
+                    }
+                ]
+            },
+            {
+                "nameCN": "畅销款",
+                "nameVN": "BEST SELLER",
+                "nameEN": "Best Sellers",
+                "items": [
+                    {
+                        "id": 401,
+                        "nameCN": "热米浆",
+                        "nameVN": "SỮA GẠO NÓNG",
+                        "nameEN": "Hot Rice Milk",
+                        "price": 30
+                    },
+                    {
+                        "id": 402,
+                        "nameCN": "热芋头奶",
+                        "nameVN": "SỮA MÔN NÓNG",
+                        "nameEN": "Hot Taro Milk",
+                        "price": 30
+                    },
+                    {
+                        "id": 403,
+                        "nameCN": "美禄冰",
+                        "nameVN": "MILO DẦM",
+                        "nameEN": "Iced Milo",
+                        "price": 30
+                    },
+                    {
+                        "id": 404,
+                        "nameCN": "黑糖珍珠鲜奶",
+                        "nameVN": "SỮA TƯƠI TRÂN CHÂU ĐƯỜNG ĐEN",
+                        "nameEN": "Brown Sugar Pearl Milk",
+                        "price": 35
+                    },
+                    {
+                        "id": 405,
+                        "nameCN": "鲜奶咖啡",
+                        "nameVN": "SỮA TƯƠI CÀ PHÊ",
+                        "nameEN": "Fresh Milk Coffee",
+                        "price": 35
+                    },
+                    {
+                        "id": 406,
+                        "nameCN": "粉红草莓奶",
+                        "nameVN": "SỮA DÂU HỒNG PASTEL",
+                        "nameEN": "Pink Strawberry Milk",
+                        "price": 35
+                    },
+                    {
+                        "id": 407,
+                        "nameCN": "冰咖啡",
+                        "nameVN": "CÀ PHÊ ĐÁ",
+                        "nameEN": "Iced Coffee",
+                        "price": 35
+                    },
+                    {
+                        "id": 408,
+                        "nameCN": "炼乳咖啡",
+                        "nameVN": "CÀ PHÊ SỮA",
+                        "nameEN": "Condensed Milk Coffee",
+                        "price": 22
+                    },
+                    {
+                        "id": 409,
+                        "nameCN": "抹茶拿铁",
+                        "nameVN": "MATCHA LATTE",
+                        "nameEN": "Matcha Latte",
+                        "price": 25
+                    },
+                    {
+                        "id": 410,
+                        "nameCN": "抹茶熊熊奶",
+                        "nameVN": "MATCHA SỮA GẦU",
+                        "nameEN": "Matcha Bear Milk",
+                        "price": 29
+                    },
+                    {
+                        "id": 411,
+                        "nameCN": "矿泉水",
+                        "nameVN": "NƯỚC SUỐI",
+                        "nameEN": "Mineral Water",
+                        "price": 18
+                    }
+                ]
+            },
+            {
+                "nameCN": "配料",
+                "nameVN": "TOPPING",
+                "nameEN": "Toppings",
+                "items": [
+                    {
+                        "id": 501,
+                        "nameCN": "黑珍珠",
+                        "nameVN": "TRÂN CHÂU ĐEN",
+                        "nameEN": "Black Pearls",
+                        "price": 5
+                    },
+                    {
+                        "id": 502,
+                        "nameCN": "白珍珠",
+                        "nameVN": "TRÂN CHÂU TRẮNG",
+                        "nameEN": "White Pearls",
+                        "price": 5
+                    },
+                    {
+                        "id": 503,
+                        "nameCN": "果冻",
+                        "nameVN": "RÂU CẦU",
+                        "nameEN": "Jelly",
+                        "price": 5
+                    },
+                    {
+                        "id": 504,
+                        "nameCN": "水果冻",
+                        "nameVN": "THẠCH TRÁI CÂY",
+                        "nameEN": "Fruit Jelly",
+                        "price": 5
+                    },
+                    {
+                        "id": 505,
+                        "nameCN": "玻璃冻",
+                        "nameVN": "THẠCH THỦY TINH",
+                        "nameEN": "Glass Jelly",
+                        "price": 5
+                    },
+                    {
+                        "id": 506,
+                        "nameCN": "棕榈籽",
+                        "nameVN": "HẠT ĐẬC",
+                        "nameEN": "Palm Seeds",
+                        "price": 5
+                    },
+                    {
+                        "id": 507,
+                        "nameCN": "布丁",
+                        "nameVN": "PUDDING",
+                        "nameEN": "Pudding",
+                        "price": 10
+                    },
+                    {
+                        "id": 508,
+                        "nameCN": "奶冻",
+                        "nameVN": "KHÚC BẠCH",
+                        "nameEN": "Milk Jelly",
+                        "price": 10
+                    },
+                    {
+                        "id": 509,
+                        "nameCN": "芝士奶盖",
+                        "nameVN": "KEM CHEESE",
+                        "nameEN": "Cheese Foam",
+                        "price": 10
+                    },
+                    {
+                        "id": 510,
+                        "nameCN": "芝士酱",
+                        "nameVN": "SỐT PHÔ MAI",
+                        "nameEN": "Cheese Sauce",
+                        "price": 10
+                    },
+                    {
+                        "id": 511,
+                        "nameCN": "抹茶酱",
+                        "nameVN": "SỐT MATCHA",
+                        "nameEN": "Matcha Sauce",
+                        "price": 10
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "PHO NHA",
+        "description": "正宗越南河粉 Authentic Vietnamese Pho",
+        "image": "https://placehold.co/400x300/f59e0b/ffffff?text=PHO+NHA",
+        "rating": 4.5,
+        "status": "open",
+        "menu": [
+            {
+                "nameCN": "牛肉河粉",
+                "nameVN": "PHỞ BÒ",
+                "nameEN": "Beef Pho",
+                "items": [
+                    {
+                        "id": 601,
+                        "nameCN": "河粉 (1-2种配料: 生肉, 腩肉/脆肉, 牛筋, 牛肉丸...)",
+                        "nameVN": "Phở 1, 2 món (Tái, nạm/gàu, gân, bò viên...)",
+                        "nameEN": "Pho with 1-2 toppings",
+                        "price": 50
+                    },
+                    {
+                        "id": 602,
+                        "nameCN": "干拌河粉 (1-2种配料)",
+                        "nameVN": "Phở khô 1, 2 món",
+                        "nameEN": "Dry Pho with 1-2 toppings",
+                        "price": 50
+                    },
+                    {
+                        "id": 603,
+                        "nameCN": "牛筋软骨河粉",
+                        "nameVN": "Phở sụn gân",
+                        "nameEN": "Pho with Cartilage & Tendon",
+                        "price": 50
+                    },
+                    {
+                        "id": 604,
+                        "nameCN": "脆牛腩河粉 (招牌)",
+                        "nameVN": "Phở GÀU GIÒN (Best seller)",
+                        "nameEN": "Crispy Brisket Pho",
+                        "price": 60
+                    },
+                    {
+                        "id": 605,
+                        "nameCN": "鲜牛腱河粉",
+                        "nameVN": "Phở bắp bò tươi",
+                        "nameEN": "Fresh Beef Shank Pho",
+                        "price": 60
+                    },
+                    {
+                        "id": 606,
+                        "nameCN": "炒生牛肉河粉",
+                        "nameVN": "Phở tái lăn",
+                        "nameEN": "Stir-fried Rare Beef Pho",
+                        "price": 70
+                    },
+                    {
+                        "id": 607,
+                        "nameCN": "鲜金钱腱河粉",
+                        "nameVN": "Phở bắp hoa tươi",
+                        "nameEN": "Fresh Beef Heel Muscle Pho",
+                        "price": 80
+                    },
+                    {
+                        "id": 608,
+                        "nameCN": "特别河粉",
+                        "nameVN": "Phở Đặc Biệt",
+                        "nameEN": "Special Pho",
+                        "price": 80
+                    },
+                    {
+                        "id": 609,
+                        "nameCN": "红烧牛肉 (粿条/河粉)",
+                        "nameVN": "Bò Kho (Hủ tiếu/Phở)",
+                        "nameEN": "Beef Stew (Noodle/Pho)",
+                        "price": 55
+                    }
+                ]
+            },
+            {
+                "nameCN": "鸡肉河粉",
+                "nameVN": "PHỞ GÀ",
+                "nameEN": "Chicken Pho",
+                "items": [
+                    {
+                        "id": 701,
+                        "nameCN": "手撕鸡河粉",
+                        "nameVN": "Phở gà xé",
+                        "nameEN": "Shredded Chicken Pho",
+                        "price": 50
+                    },
+                    {
+                        "id": 702,
+                        "nameCN": "鸡腿肉河粉",
+                        "nameVN": "Phở má đùi/đùi gà",
+                        "nameEN": "Chicken Thigh Pho",
+                        "price": 60
+                    },
+                    {
+                        "id": 703,
+                        "nameCN": "大鸡腿河粉",
+                        "nameVN": "Phở gà góc tư",
+                        "nameEN": "Chicken Leg Quarter Pho",
+                        "price": 100
+                    }
+                ]
+            },
+            {
+                "nameCN": "加菜/配料",
+                "nameVN": "MÓN THÊM",
+                "nameEN": "Side Dishes / Extras",
+                "items": [
+                    {
+                        "id": 801,
+                        "nameCN": "加肉 (生肉, 腩肉, 牛筋...)",
+                        "nameVN": "Thịt thêm (Tái, nạm/gàu, gân...)",
+                        "nameEN": "Extra Meat",
+                        "price": 40
+                    },
+                    {
+                        "id": 802,
+                        "nameCN": "加鲜牛腱",
+                        "nameVN": "Bắp bò tươi thêm",
+                        "nameEN": "Extra Fresh Beef Shank",
+                        "price": 50
+                    },
+                    {
+                        "id": 803,
+                        "nameCN": "加鲜金钱腱",
+                        "nameVN": "Bắp hoa tươi thêm",
+                        "nameEN": "Extra Fresh Beef Heel Muscle",
+                        "price": 60
+                    },
+                    {
+                        "id": 804,
+                        "nameCN": "加鸡腿肉",
+                        "nameVN": "Má đùi/đùi gà thêm",
+                        "nameEN": "Extra Chicken Thigh",
+                        "price": 45
+                    },
+                    {
+                        "id": 805,
+                        "nameCN": "加大鸡腿",
+                        "nameVN": "Gà góc tư thêm",
+                        "nameEN": "Extra Chicken Leg Quarter",
+                        "price": 80
+                    },
+                    {
+                        "id": 806,
+                        "nameCN": "加鸡杂",
+                        "nameVN": "Lòng gà thêm",
+                        "nameEN": "Extra Chicken Giblets",
+                        "price": 40
+                    },
+                    {
+                        "id": 807,
+                        "nameCN": "加1个蛋",
+                        "nameVN": "Chén 1 trứng",
+                        "nameEN": "1 Egg",
+                        "price": 6
+                    },
+                    {
+                        "id": 808,
+                        "nameCN": "加2个蛋",
+                        "nameVN": "Chén 2 trứng",
+                        "nameEN": "2 Eggs",
+                        "price": 10
+                    },
+                    {
+                        "id": 809,
+                        "nameCN": "加牛骨髓",
+                        "nameVN": "Chén tủy thêm",
+                        "nameEN": "Extra Marrow",
+                        "price": 15
+                    },
+                    {
+                        "id": 810,
+                        "nameCN": "牛骨髓加蛋",
+                        "nameVN": "Chén tủy trứng",
+                        "nameEN": "Marrow with Egg",
+                        "price": 20
+                    },
+                    {
+                        "id": 811,
+                        "nameCN": "加河粉",
+                        "nameVN": "Chén bánh thêm",
+                        "nameEN": "Extra Noodles",
+                        "price": 10
+                    }
+                ]
+            }
+        ]
+    }
+]
